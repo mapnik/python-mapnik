@@ -141,6 +141,7 @@ ext_modules = [
           ],
           extra_compile_args=extra_comp_args,
           extra_link_args=linkflags,
+          cxx_std=20
      )
 ]
 
